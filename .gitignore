@@ -1,0 +1,16 @@
+node_modules
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependency directories (Cái này quan trọng nhất nè)
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
